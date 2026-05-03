@@ -1,0 +1,35 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# ML / data
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+data/
+runs/
+wandb/
+checkpoints/
+*.h5
+
+# Secrets
+.env
+*.key
